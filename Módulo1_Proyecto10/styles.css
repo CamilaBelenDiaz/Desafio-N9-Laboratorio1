@@ -1,0 +1,79 @@
+header img{
+    height: 400pt;
+    width: 100%;
+}
+
+main{
+    width: 80%;
+    padding: 10px;
+    display: block;
+    margin: auto;
+}
+
+main h1{
+    font-family: 'roboto slab';
+    font-size: 44pt;
+    font-weight: bold;
+    color: #0a2ff1;
+}
+
+main p{
+    font-family: 'Roboto';
+    font-size: 19pt;
+    font-weight: 400;
+    color: #000000;
+}
+
+main h6{
+    font-family: 'Roboto';
+    font-size: 19pt;
+    font-weight: bold;
+    color: #0a2ff1;
+}
+
+.foto1{
+    width: 80%;
+    display: block;
+    margin: auto;
+}
+
+section{
+    width: 80%;
+    display: block;
+    margin: auto;
+}
+section p{
+    font-family: 'Roboto';
+    font-size: 18pt;
+    font-weight: 400;
+    color: #000000;
+}
+
+section button{
+    font-family: 'roboto';
+    font-size: 20pt;
+    font-weight: 400;
+    background-color: #0a2ff1;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px ;
+    cursor: pointer;  /*mano al pasar*/
+    transition: 0.3s ease;  /*animacion suave*/
+}
+
+button:hover{
+    background-color: #15163d; /* cambia el fondo */
+    color: #0a2ff1;             /* cambia el color del texto */
+}
+    
+
+footer{
+    width: 100%;
+    margin-top: 20px;
+}
+
+.linea{
+    background-color: #15163d;
+    height: 20px;
+
+}
